@@ -1,0 +1,5 @@
+google-genai
+pymongo
+pandas
+matplotlib
+python-dotenv
